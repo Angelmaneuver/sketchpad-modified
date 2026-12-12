@@ -1,0 +1,19 @@
+<?php
+/**
+ * Postit block styles.
+ *
+ * @package    Sketchpad
+ * @since      3.0.0
+ */
+
+// @codingStandardsIgnoreStart
+return [
+	[ 'name' => 'core/archives' ],
+	[ 'name' => 'core/categories' ],
+	[ 'name' => 'core/latest-comments' ],
+	[ 'name' => 'core/latest-posts' ],
+	[ 'name' => 'core/loginout' ],
+	[ 'name' => 'core/page-list' ],
+	[ 'name' => 'core/social-links' ],
+];
+// @codingStandardsIgnoreEnd

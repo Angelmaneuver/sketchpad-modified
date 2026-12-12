@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Sketchpad - modified 1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/sketchpad-modified\n"
-"POT-Creation-Date: 2026-11-08T05:47:38+00:00\n"
+"POT-Creation-Date: 2026-12-12T15:45:33+00:00\n"
 "PO-Revision-Date: 2020-06-28 21:48+0000\n"
 "Last-Translator: root <f_a-18hornet@hotmail.co.jp>\n"
 "Language-Team: Japanese\n"
@@ -41,299 +41,217 @@ msgstr ""
 msgid "https://github.com/Angelmaneuver"
 msgstr ""
 
-#: includes/basic/load.php:39
-msgid "Site Setting"
-msgstr "サイト設定"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:113
+msgid "Theme"
+msgstr "テーマ"
 
-#: includes/basic/load.php:66
-msgid "Post Setting"
-msgstr "投稿設定"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:114
+#: assets/js/sketchpad-editor-image-dimensions.js:13
+msgid "Default"
+msgstr "デフォルト"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:52
-msgid "Admin Page Setting"
-msgstr "管理画面設定"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:115
+msgid "Transparent"
+msgstr "透明"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:53
-msgid "Please enter if you want to background image for the admin panel."
-msgstr "管理画面に背景画像が必要な場合は入力してください。"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:116
+msgid "Save"
+msgstr "保存"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:112
-msgid "Activate the background image setting in the admin panel."
-msgstr "管理画面で背景画像の設定を有効にする。"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:117
+msgid "Saving..."
+msgstr "保存中..."
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:122
-msgid "Background"
-msgstr "背景"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:118
+msgid "Settings saved."
+msgstr "設定を保存しました。"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:122
-msgid "Image"
-msgstr "画像"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:119
+msgid "Could not save settings."
+msgstr "設定を保存できませんでした。"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:131
-#: includes/basic/theme-customizer/class-sm-color-setting-initializer.php:94
-msgid "Color"
-msgstr "色"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:133
+msgid "Post editor background"
+msgstr "投稿編集画面の背景色"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:139
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:160
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:176
-msgid "Reset"
-msgstr "初期値に戻す"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:134
+msgid "Post Editor Background"
+msgstr "投稿編集画面の背景色設定"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:146
-msgid "Opacity"
-msgstr "透過率"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:135
+msgid "Close post editor background settings"
+msgstr "投稿編集画面の背景色設定を閉じる"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:147
-msgid "The more you slide to the left, the higher the transparency."
-msgstr "左にスライドするほど透明度が高くなります。"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:136
+msgid "Use a separate background color"
+msgstr "投稿編集画面専用の背景色を使う"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:167
-msgid "Transparent DOM"
-msgstr "透過させる DOM"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:137
+msgid "This changes the post editor only, not the site."
+msgstr "サイト全体の背景色は変更されず、投稿編集画面のみに適用されます。"
 
-#: includes/basic/theme-customizer/class-sm-admin-page-setting-initializer.php:168
-msgid "Enter the DOM element you want to make transparent."
-msgstr "透過させたい DOM 要素を入力してください。"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:138
+msgid "Background color"
+msgstr "背景色"
 
-#: includes/basic/theme-customizer/class-sm-color-setting-initializer.php:44
-msgid "Background Color Setting"
-msgstr "背景色設定"
-
-#: includes/basic/theme-customizer/class-sm-color-setting-initializer.php:45
-msgid "Please enter if you want to background color setting."
-msgstr "背景色を設定したい場合は入力してください。"
-
-#: includes/basic/theme-customizer/class-sm-color-setting-initializer.php:84
-msgid "Background color setting enable"
-msgstr "背景色の設定を有効化する"
-
-#: includes/basic/theme-customizer/class-sm-extend-page-title-initializer.php:58
-msgid "Page"
-msgstr "ページ"
-
-#: includes/basic/theme-customizer/class-sm-extend-page-title-initializer.php:68
-msgid "page"
-msgstr "ページ"
-
-#. translators: %1$s: Post type
-#: includes/basic/theme-customizer/class-sm-extend-post-title-base-initializer.php:67
-#, php-format
-msgid "%1$s Title Setting"
-msgstr "%1$sタイトル設定"
-
-#. translators: %1$s: Post type
-#: includes/basic/theme-customizer/class-sm-extend-post-title-base-initializer.php:72
-#, php-format
-msgid "Please enter if you want to add text to all %1$s titles."
-msgstr "%1$sタイトルに文言を追加したい場合は入力してください"
-
-#. translators: %1$s: Post type
-#: includes/basic/theme-customizer/class-sm-extend-post-title-base-initializer.php:115
-#, php-format
-msgid "%1$s title extend enable"
-msgstr "%1$sタイトルの拡張を有効化する"
-
-#. translators: %1$s: Post type
-#: includes/basic/theme-customizer/class-sm-extend-post-title-base-initializer.php:126
-#, php-format
-msgid "Extend all %1$s titles"
-msgstr "全ての%1$sタイトルを拡張する"
-
-#. translators: %1$s: Post type
-#: includes/basic/theme-customizer/class-sm-extend-post-title-base-initializer.php:131
-#, php-format
-msgid "* The title of the %1$s is set at location specified by the \"{title}\" keyword."
-msgstr "* %1$sのタイトルが、\"{title}\"キーワードで指定された箇所に設定されます。"
-
-#: includes/basic/theme-customizer/class-sm-extend-post-title-initializer.php:58
-msgid "Post"
-msgstr "記事"
-
-#: includes/basic/theme-customizer/class-sm-extend-post-title-initializer.php:68
-msgid "post"
-msgstr "記事"
-
-#: includes/basic/theme-customizer/class-sm-hamburger-menu-button-initializer.php:48
-msgid "Hamburger menu Button Setting"
-msgstr "ハンバ－ガ－メニュ－ボタン設定"
-
-#: includes/basic/theme-customizer/class-sm-hamburger-menu-button-initializer.php:49
-msgid "Configure settings for the button that hamburger menu of the page."
-msgstr "ハンバ－ガ－メニュ－ボタンの設定"
-
-#: includes/basic/theme-customizer/class-sm-hamburger-menu-button-initializer.php:107
-msgid "Hamburger menu Button enable"
-msgstr "ハンバ－ガ－メニュ－ボタンを有効化する"
-
-#: includes/basic/theme-customizer/class-sm-hamburger-menu-button-initializer.php:114
-msgid "Hamburger menu Button Open Mark"
-msgstr "ハンバ－ガ－メニュ－ (開く) ボタンのマ－ク"
-
-#: includes/basic/theme-customizer/class-sm-hamburger-menu-button-initializer.php:120
-msgid "Hamburger menu Button Close Mark"
-msgstr "ハンバ－ガ－メニュ－ (閉じる) ボタンのマ－ク"
-
-#: includes/basic/theme-customizer/class-sm-hamburger-menu-button-initializer.php:129
-msgid "Hamburger menu Button Background Color"
-msgstr "ハンバ－ガ－メニュ－ボタンの背景色"
-
-#: includes/basic/theme-customizer/class-sm-hamburger-menu-button-initializer.php:138
-msgid "Hamburger menu Button Hover Background Color"
-msgstr "ハンバ－ガ－メニュ－ボタンの背景色 (オンマウス時)"
-
-#: includes/basic/theme-customizer/class-sm-hamburger-menu-button-initializer.php:147
-msgid "Hamburger menu Button Border Color"
-msgstr "ハンバ－ガ－メニュ－ボタンの枠線色"
-
-#: includes/basic/theme-customizer/class-sm-insert-body-tag-initializer.php:41
-msgid "Body Tag Setting"
-msgstr "Bodyタグ設定"
-
-#: includes/basic/theme-customizer/class-sm-insert-body-tag-initializer.php:42
-msgid "Please enter if you want to insert in directly under the body tag"
-msgstr "Bodyタグ直下に挿入する場合は入力してください。"
-
-#: includes/basic/theme-customizer/class-sm-insert-body-tag-initializer.php:81
-msgid "Directly Under the Body Tag"
-msgstr "Bodyタグ直下"
-
-#: includes/basic/theme-customizer/class-sm-insert-body-tag-initializer.php:87
-#: includes/basic/theme-customizer/class-sm-insert-head-tag-initializer.php:86
-msgid "Priority"
-msgstr "優先度"
-
-#: includes/basic/theme-customizer/class-sm-insert-body-tag-initializer.php:88
-msgid "The more you slide to the left, the faster it will be output to directly under the Body tag."
-msgstr "左にスライドするほどBodyタグ直下への出力が早くなります。"
-
-#: includes/basic/theme-customizer/class-sm-insert-head-tag-initializer.php:41
-msgid "Head Tag Setting"
-msgstr "Headタグ設定"
-
-#: includes/basic/theme-customizer/class-sm-insert-head-tag-initializer.php:42
-msgid "Please enter if you want to insert in the head tag"
-msgstr "Headタグに挿入する場合は入力してください。"
-
-#: includes/basic/theme-customizer/class-sm-insert-head-tag-initializer.php:87
-msgid "The more you slide to the left, the faster it will be output to the Head tag."
-msgstr "左にスライドするほどHeadタグへの出力が早くなります。"
-
-#: includes/basic/theme-customizer/class-sm-return2top-button-initializer.php:47
+#: includes/hooks/actions/enqueue-block-editor-assets.php:155
 msgid "Top Button Setting"
 msgstr "トップへ戻るボタン設定"
 
-#: includes/basic/theme-customizer/class-sm-return2top-button-initializer.php:48
-msgid "Configure settings for the button that returns to the top of the page."
-msgstr "ペ－ジの先頭に戻るボタンの設定"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:156
+msgid "Close top button settings"
+msgstr "トップへ戻るボタンの設定を閉じる"
 
-#: includes/basic/theme-customizer/class-sm-return2top-button-initializer.php:101
+#: includes/hooks/actions/enqueue-block-editor-assets.php:157
+msgid "Configure the appearance of the Return to top button."
+msgstr "トップへ戻るボタンの見栄えを設定します。"
+
+#: includes/hooks/actions/enqueue-block-editor-assets.php:158
 msgid "Top Button enable"
 msgstr "トップへ戻るボタンを有効化する"
 
-#: includes/basic/theme-customizer/class-sm-return2top-button-initializer.php:108
-msgid "Top Button Mark"
-msgstr "トップへ戻るボタンのマ－ク"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:159
+msgid "Mark"
+msgstr "マーク"
 
-#: includes/basic/theme-customizer/class-sm-return2top-button-initializer.php:117
-msgid "Top Button Background Color"
-msgstr "トップへ戻るボタンの背景色"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:160
+#: includes/hooks/actions/enqueue-block-editor-assets.php:186
+msgid "Background Color"
+msgstr "背景色"
 
-#: includes/basic/theme-customizer/class-sm-return2top-button-initializer.php:126
-msgid "Top Button Hover Background Color"
-msgstr "トップへ戻るボタンの背景色 (オンマウス時)"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:161
+#: includes/hooks/actions/enqueue-block-editor-assets.php:187
+msgid "Hover Background Color"
+msgstr "背景色 (オンマウス時)"
 
-#: includes/basic/theme-customizer/class-sm-return2top-button-initializer.php:135
-msgid "Top Button Border Color"
-msgstr "トップへ戻るボタンの枠線色"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:162
+#: includes/hooks/actions/enqueue-block-editor-assets.php:188
+msgid "Border Color"
+msgstr "枠線色"
 
-#: includes/basic/theme-customizer/class-sm-rss-initializer.php:42
-msgid "RSS Feed Setting"
-msgstr "RSSフィードの設定"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:180
+msgid "Hamburger menu Button Setting"
+msgstr "ハンバ－ガ－メニュ－ボタン設定"
 
-#: includes/basic/theme-customizer/class-sm-rss-initializer.php:43
-msgid "Set whether to output an eye-catching image to RSS Feed."
-msgstr "アイキャッチ画像をRSSフィードに出力するかどうかの設定"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:181
+msgid "Close hamburger menu button settings"
+msgstr "ハンバ－ガ－メニュ－ボタンの設定を閉じる"
 
-#: includes/basic/theme-customizer/class-sm-rss-initializer.php:99
-msgid "output eye-catching image"
-msgstr "アイキャッチ画像を出力する"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:182
+msgid "Configure the appearance of the hamburger menu."
+msgstr "ハンバーガーメニューの見栄えを設定します。"
 
-#: includes/basic/theme-customizer/class-sm-rss-initializer.php:105
-msgid "to incluede the \"media:content\" tag"
-msgstr "\"media:content\"タグを追加する"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:183
+msgid "Hamburger menu Button enable"
+msgstr "ハンバ－ガ－メニュ－ボタンを有効化する"
 
-#: includes/basic/theme-customizer/class-sm-rss-initializer.php:111
-msgid "to incluede the \"enclosure\" tag"
-msgstr "\"enclosure\"タグを追加する"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:184
+msgid "Mark (Open)"
+msgstr "マーク (開く)"
 
-#: includes/basic/theme-customizer/class-sm-rss-initializer.php:117
-msgid "Image Size"
-msgstr "画像サイズ"
+#: includes/hooks/actions/enqueue-block-editor-assets.php:185
+msgid "Mark (Close)"
+msgstr "マーク (閉じる)"
 
-#: includes/block/pattern.php:19
-msgid "sidebar"
-msgstr "サイドバー"
-
-#: includes/block/style/core/column.php:12
-msgid "Match width to content"
-msgstr "幅をコンテンツに合わせる"
-
-#: includes/block/style/core/group.php:12
-msgid "Indent"
-msgstr "インデント"
-
-#: includes/block/style/core/group.php:13
-msgid "If empty, the element will not be displayed"
-msgstr "子要素を持たない場合、非表示にする"
-
-#: includes/block/style/core/group.php:14
-msgid "Align to the start position * For row blocks"
-msgstr "先端に揃える * 行ブロック用"
-
-#: includes/block/style/core/group.php:15
-msgid "Align to the center position * For row blocks"
-msgstr "中央に揃える * 行ブロック用"
-
-#: includes/block/style/core/group.php:16
-msgid "Align to the end position * For row blocks"
-msgstr "終端に揃える * 行ブロック用"
-
-#: includes/block/style/core/heading.php:12
-msgid "Under Line"
-msgstr "下線付き"
-
-#: includes/block/style/core/paragraph.php:12
-msgid "Single character indentation"
-msgstr "1文字字下げする"
-
-#: includes/block/style/core/paragraph.php:13
-msgid "Two character indentation"
-msgstr "2文字字下げする"
-
-#: includes/block/style/core/paragraph.php:14
-msgid "Three character indentation"
-msgstr "3文字字下げする"
-
-#: includes/block/style/core/paragraph.php:15
-msgid "Open one character between line"
-msgstr "行間を1文字開ける"
-
-#: includes/block/style/core/paragraph.php:16
-msgid "Speech"
-msgstr "台詞"
-
-#: includes/block/style/core/paragraph.php:17
-msgid "Change the display to R18."
-msgstr "R18表示に変更する"
-
-#: includes/block/styles.php:29
+#: includes/hooks/actions/init.php:48
 msgid "Image Postit"
 msgstr "ポストイット (画像)"
 
-#: includes/block/styles.php:92
+#: includes/hooks/actions/init.php:111
 msgid "Sketchpad Style"
 msgstr "メモ帳スタイル"
+
+#: includes/hooks/actions/init.php:159
+msgid "sidebar"
+msgstr "サイドバー"
+
+#: includes/hooks/components/block/styles/core/column.php:11
+msgid "Match width to content"
+msgstr "幅をコンテンツに合わせる"
+
+#: includes/hooks/components/block/styles/core/group.php:11
+msgid "Indent"
+msgstr "インデント"
+
+#: includes/hooks/components/block/styles/core/group.php:12
+msgid "If empty, the element will not be displayed"
+msgstr "子要素を持たない場合、非表示にする"
+
+#: includes/hooks/components/block/styles/core/group.php:13
+msgid "Align to the start position * For row blocks"
+msgstr "先端に揃える * 行ブロック用"
+
+#: includes/hooks/components/block/styles/core/group.php:14
+msgid "Align to the center position * For row blocks"
+msgstr "中央に揃える * 行ブロック用"
+
+#: includes/hooks/components/block/styles/core/group.php:15
+msgid "Align to the end position * For row blocks"
+msgstr "終端に揃える * 行ブロック用"
+
+#: includes/hooks/components/block/styles/core/heading.php:11
+msgid "Under Line"
+msgstr "下線付き"
+
+#: includes/hooks/components/block/styles/core/paragraph.php:11
+msgid "Single character indentation"
+msgstr "1文字字下げする"
+
+#: includes/hooks/components/block/styles/core/paragraph.php:12
+msgid "Two character indentation"
+msgstr "2文字字下げする"
+
+#: includes/hooks/components/block/styles/core/paragraph.php:13
+msgid "Three character indentation"
+msgstr "3文字字下げする"
+
+#: includes/hooks/components/block/styles/core/paragraph.php:14
+msgid "Open one character between line"
+msgstr "行間を1文字開ける"
+
+#: includes/hooks/components/block/styles/core/paragraph.php:15
+msgid "Speech"
+msgstr "台詞"
+
+#: includes/hooks/components/block/styles/core/paragraph.php:16
+msgid "Change the display to R18."
+msgstr "R18表示に変更する"
+
+#: includes/hooks/components/editor_background_color/shared/update-editor-background-setting.php:34
+msgid "Please select a valid background color."
+msgstr "有効な背景色を選択してください。"
+
+#: includes/hooks/components/editor_background_color/shared/update-editor-background-setting.php:51
+msgid "Could not save post editor background settings."
+msgstr "投稿編集画面の背景色設定を保存できませんでした。"
+
+#: includes/hooks/components/hamburger_menu/actions/wp-footer.php:37
+msgid "Open sidebar"
+msgstr "サイドバーを開く"
+
+#: includes/hooks/components/hamburger_menu/actions/wp-footer.php:38
+msgid "Close sidebar"
+msgstr "サイドバーを閉じる"
+
+#: includes/hooks/components/hamburger_menu/shared/update-hamburger-menu-setting.php:47
+msgid "Please enter valid hamburger menu button settings."
+msgstr "ハンバ－ガ－メニュ－ボタンの設定を正しく入力してください。"
+
+#: includes/hooks/components/hamburger_menu/shared/update-hamburger-menu-setting.php:68
+msgid "Could not save hamburger menu button settings."
+msgstr "ハンバ－ガ－メニュ－ボタンの設定を保存できませんでした。"
+
+#: includes/hooks/components/return_to_top/actions/wp-footer.php:35
+msgid "Back to top"
+msgstr "ページの先頭へ戻る"
+
+#: includes/hooks/components/return_to_top/shared/update-return-to-top-setting.php:42
+msgid "Please enter valid return to top button settings."
+msgstr "トップへ戻るボタンの設定を正しく入力してください。"
+
+#: includes/hooks/components/return_to_top/shared/update-return-to-top-setting.php:62
+msgid "Could not save return to top button settings."
+msgstr "トップへ戻るボタンの設定を保存できませんでした。"
 
 #: patterns/404.php
 msgctxt "Pattern title"
@@ -354,7 +272,6 @@ msgid "Header Image"
 msgstr "ヘッダー画像"
 
 #: patterns/header-image.php:16
-#, fuzzy
 msgid "Header image"
 msgstr "ヘッダー画像"
 
@@ -408,39 +325,35 @@ msgctxt "Pattern title"
 msgid "Site Info"
 msgstr ""
 
-#: assets/js/sketchpad-image-dimensions.js:10
+#: assets/js/sketchpad-editor-image-dimensions.js:10
 msgid "No unit"
 msgstr "単位無し"
 
-#: assets/js/sketchpad-image-dimensions.js:13
-msgid "Default"
-msgstr "デフォルト"
-
-#: assets/js/sketchpad-image-dimensions.js:14
+#: assets/js/sketchpad-editor-image-dimensions.js:14
 msgid "High"
 msgstr "高"
 
-#: assets/js/sketchpad-image-dimensions.js:15
+#: assets/js/sketchpad-editor-image-dimensions.js:15
 msgid "Low"
 msgstr "低"
 
-#: assets/js/sketchpad-image-dimensions.js:16
+#: assets/js/sketchpad-editor-image-dimensions.js:16
 msgid "Auto"
 msgstr "自動"
 
-#: assets/js/sketchpad-image-dimensions.js:51
+#: assets/js/sketchpad-editor-image-dimensions.js:51
 msgid "Image size units"
 msgstr "画像サイズ単位"
 
-#: assets/js/sketchpad-image-dimensions.js:56
+#: assets/js/sketchpad-editor-image-dimensions.js:56
 msgid "Width unit"
 msgstr "幅の単位"
 
-#: assets/js/sketchpad-image-dimensions.js:62
+#: assets/js/sketchpad-editor-image-dimensions.js:62
 msgid "Height unit"
 msgstr "高さの単位"
 
-#: assets/js/sketchpad-image-dimensions.js:73
+#: assets/js/sketchpad-editor-image-dimensions.js:73
 msgid "Fetch priority"
 msgstr "フェッチ優先度"
 
@@ -528,6 +441,41 @@ msgstr "フォーム要素枠線色"
 msgctxt "Color name"
 msgid "Basic Part Font Color"
 msgstr "基本文字色"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Return to top Button Background Color"
+msgstr "トップへ戻るボタンの背景色"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Return to top Button Hover Background Color"
+msgstr "トップへ戻るボタンの背景色 (オンマウス時)"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Return to top Button Border Color"
+msgstr "トップへ戻るボタンの枠線色"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Hamburger Menu Background Color"
+msgstr "ハンバ－ガ－メニュ－の背景色"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Hamburger Menu Hover Background Color"
+msgstr "ハンバ－ガ－メニュ－の背景色 (オンマウス時)"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Hamburger Menu Border Color"
+msgstr "ハンバ－ガ－メニュ－の枠線色"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Transparent"
+msgstr "透明"
 
 #: theme.json
 msgctxt "Template part name"

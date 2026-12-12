@@ -3,9 +3,9 @@ Contributors :     Angelmaneuver
 Author URI:        https://github.com/Angelmaneuver
 Donate link:
 Tags:              full-site-editing, blog, two-columns, right-sidebar, custom-background, custom-header, custom-menu, editor-style, post-formats, sticky-post, threaded-comments, featured-images, translation-ready
-Requires at least: 7.4.12
+Requires at least: 7.2
 Tested up to     : Latest
-Stable tag       : 3.0.0
+Stable tag       : 3.2.0
 License:           GNU General Public License V3
 License URI:       http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -88,7 +88,18 @@ From your Admin Panel, use the menu to select Plugins -> Add New. Search the nec
 
 == Changelog ==
 
-= V3.0.0 - XX.XX.YYYY =
+= V3.2.0 - 13.12.2026 =
+* Update : Reorganized features and migrated some discontinued functions to plugins.
+
+= V3.1.0 - 08.11.2026 =
+* New    : Added new CSS styles for image size units in the block editor.
+* New    : Introduced a new JavaScript file for handling image dimensions and fetch priority.
+* New    : Extended the core image block functionality to support unitless dimensions and fetch priority attributes.
+* Update : Updated theme information in style.css and _theme_info.scss to reflect the new version and requirements.
+* Update : Modified header image pattern to include new attributes for width, height, and fetch priority.
+* Update : Updated language files for Japanese translations and POT file for new strings.
+
+= V3.0.0 - 21.03.2022 =
 * Update : Update from classic theme to block theme.
 
 = V2.1.0 - 29.01.2022 =

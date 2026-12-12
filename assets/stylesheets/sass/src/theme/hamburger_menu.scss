@@ -8,6 +8,7 @@
     display: none;
   }
   @include Preset.responsive('md') {
+    display: flex;
     @include Preset.GetFontPreSet(1.25rem);
     @include Preset.BaseFontFamily;
     position: fixed;
@@ -23,19 +24,50 @@
     text-decoration: none;
     cursor: pointer;
     @include Preset.SketchpadSuperLayer;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 
-    &:focus {
-      outline: 0;
+    &:focus-visible {
+      outline: 0.125rem solid #FFFFFF;
+      outline-offset: 0.125rem;
+    }
+
+    &:active {
+      transform: scale(0.96);
     }
 
     .close {
       display: none;
     }
 
-    * {
-      font-size: 1.875rem;
-      width: initial;
-      height: initial;
+    &[aria-expanded='true'] {
+      .open {
+        display: none;
+      }
+
+      .close {
+        display: inline-flex;
+      }
     }
+
+    .open,
+    .close {
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+
+      * {
+        font-size: 1.875rem;
+        width: initial;
+        height: initial;
+      }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hamburger {
+    transition: none;
   }
 }
