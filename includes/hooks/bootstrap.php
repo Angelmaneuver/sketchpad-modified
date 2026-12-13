@@ -32,5 +32,6 @@ require_once get_template_directory() . '/includes/hooks/filters/admin-body-clas
  * Loading custom feature's hooks.
  */
 require_once get_template_directory() . '/includes/hooks/components/editor_background_color/bootstrap.php';
+require_once get_template_directory() . '/includes/hooks/components/user_custom/bootstrap.php';
 require_once get_template_directory() . '/includes/hooks/components/hamburger_menu/bootstrap.php';
 require_once get_template_directory() . '/includes/hooks/components/return_to_top/bootstrap.php';
