@@ -90,6 +90,7 @@ From your Admin Panel, use the menu to select Plugins -> Add New. Search the nec
 
 = V3.2.1 - 14.12.2026 =
 * Update : regression fix the user custom styles feature.
+* Update : Set default background color.
 
 = V3.2.0 - 13.12.2026 =
 * Update : Reorganized features and migrated some discontinued functions to plugins.

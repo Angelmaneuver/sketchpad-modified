@@ -52,7 +52,8 @@
 	},
 	"styles": {
 		"color": {
-			"text": "var(--wp--preset--color--sketchpad-basic-font-color)"
+			"text": "var(--wp--preset--color--sketchpad-basic-font-color)",
+			"background": "var(--wp--preset--color--sketchpad-background)"
 		},
 		"spacing": {
 			"blockGap": "3.125rem"
